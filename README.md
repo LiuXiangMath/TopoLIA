@@ -54,6 +54,37 @@ pip install -r requirements.txt
 
 ---
 
+
+## Data Preparation
+
+The datasets used in this study are described in [data/readme.md](data/readme.md), together with the corresponding download links.
+
+
+After downloading and extracting the datasets, organize the molecular structure files as follows:
+
+```text
+data/
+├── all-pdbs/
+│   └── PDB_ID/
+│       ├── PDB_ID_pocket.pdb
+│       └── PDB_ID_ligand.mol2
+├── all-pqrs/
+│   └── PDB_ID.pqr
+├── pretrain-pdbs.txt
+├── train_data_2007.txt
+├── test_data_2007.txt
+├── train_data_2013.txt
+├── test_data_2013.txt
+├── train_data_2016.txt
+└── test_data_2016.txt
+```
+
+The PDB and MOL2 files provide atomic coordinates for geometric feature construction, while the PQR and MOL2 files provide
+additional atomic charge information for electrostatic feature construction.
+
+The input and output paths can be configured in
+[configs/config.py](configs/config.py).
+
 ## Usage
 
 TopoLIA experiments consist of three main stages:
