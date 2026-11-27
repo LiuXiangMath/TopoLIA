@@ -3,11 +3,12 @@ The PDBbind datasets used in this work can be downloaded from:
 
 [https://www.pdbbind-plus.org.cn/](https://www.pdbbind-plus.org.cn/)
 
+The pqr data can be found from [here](https://drive.google.com/file/d/1ypUE6o88UrogpuZM_SIe95uhYzhBfMHK/view?usp=drive_link)
 
 
 The LBA30 and LBA60 datasets can be downloaded from [https://www.atom3d.ai/](https://www.atom3d.ai/)
 
-The dataset for docking power can be downloaded from [https://weilab.math.msu.edu/AGL-Score](https://weilab.math.msu.edu/AGL-Score)
+The dataset for docking power can be downloaded from [here](https://drive.google.com/file/d/1eWJytqq0gzoynxfAhdQunPZwCx9i-DpT/view?usp=drive_link)
 
 
 
