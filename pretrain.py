@@ -68,7 +68,7 @@ def main(para):
             os.makedirs(para.model_folder)
         save_path = para.model_folder+f'/model-{e}.pt'
         remove_path = para.model_folder+f'/model-{int(e-1)}.pt'
-        torch.save(model.state_dict(), save_path)
+        save_model(path=save_path, model=model, optimizer=optimizer, scheduler=scheduler)
         os.system('rm '+remove_path)
 
 
