@@ -552,7 +552,7 @@ class Finetune(nn.Module):
         pretrained = Pretrain(para)
         if use_pretrain:
             state = torch.load(model_path, map_location="cpu",weights_only=False)
-            pretrained.load_state_dict(state, strict=True)
+            pretrained.load_state_dict(state['model'], strict=True)
         self.backbone = pretrained
         
         self.fc = nn.Sequential(
