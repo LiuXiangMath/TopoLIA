@@ -121,7 +121,7 @@ During pretraining, a subset of persistent spectral tokens is masked and reconst
 
 Alternatively, a pretrained TopoLIA checkpoint can be downloaded from:
 
-[Pretrained model](https://drive.google.com/file/d/1E0FvYK_swVVMRRPklxGF9rGsrCrw3EDa/view?usp=sharing)
+[Pretrained model](https://drive.google.com/file/d/1M7oLIUJnJIHIcxIFIr6n-fWXzepeGroz/view?usp=drive_link)
 
 Place the downloaded checkpoint under:
 
