@@ -68,7 +68,7 @@ def main(para):
             os.makedirs(para.model_folder)
         save_path = para.model_folder+f'/model-{e}.pt'
         remove_path = para.model_folder+f'/model-{int(e-1)}.pt'
-        save_model(path=save_path, model=model, optimizer=optimizer, scheduler=scheduler)
+        save_model(path=save_path, model=model, para=para, optimizer=optimizer, scheduler=scheduler, epoch=e)
         os.system('rm '+remove_path)
 
 
