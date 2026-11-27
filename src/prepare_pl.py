@@ -20,7 +20,7 @@ def prepare_laplacian(dataname,para):
         filename = './data/pretrain-pdbs.txt'
         f = open(filename)
         data = eval(f.read())
-        pdbs = [p for p in data if p not in miss]
+        pdbs = [p for p in data if p not in bad]
         f.close()
     
     print(f'Prepare feature for PDBbind-v{dataname}, all {len(data)} samples ')
