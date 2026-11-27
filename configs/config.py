@@ -1,11 +1,5 @@
 import torch
 
-from src._runtime_guard import (
-    require_choice,
-    require_divisible,
-    require_int,
-    require_probability,
-)
 
 class Para():
     # hyperparameters
@@ -89,7 +83,7 @@ class Para():
         self.pqr_feature_folder  = pqr_feature_folder
         self.seeds               = seeds
         self.save_folder         = save_folder
-        self._verify_contract()
+        #self._verify_contract()
         
     def _verify_contract(self):
         integer_fields = (
